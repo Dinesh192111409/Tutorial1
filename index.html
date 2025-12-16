@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Cyberollie – Job Master</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div>
+      <div class="logo">CYBEROLLIE</div>
+
+      <nav class="menu">
+        <a href="index.html" class="menu-btn active">Job Master</a>
+        <a href="job-seekers.html" class="menu-btn">Job Seekers</a>
+        <a href="recruiter.html" class="menu-btn">Recruiter</a>
+        <a href="user-details.html" class="menu-btn">User Details</a>
+      </nav>
+    </div>
+
+    <div class="sidebar-footer">
+      <a href="settings.html" class="footer-btn">Settings</a>
+      <a href="logout.html" class="footer-btn signout">Sign Out</a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="main">
+
+    <!-- Top Bar -->
+    <div class="topbar">
+      <h2>Job Details</h2>
+
+      <!-- Profile Name as Link -->
+      <a href="profile.html" class="profile">
+        Karthik Dasari
+      </a>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters">
+      <select>
+        <option>Select Industry</option>
+      </select>
+
+      <select>
+        <option>Select Job Role</option>
+      </select>
+
+      <button class="apply-btn">Apply</button>
+
+      <input type="text" class="search" placeholder="Search">
+    </div>
+
+    <!-- Job Cards -->
+    <section class="grid">
+
+      <div class="card">
+        <div>
+          <h4>
+            Software Developer/Analyst
+            <span class="job-id">(123456)</span>
+          </h4>
+          <div class="location">United States of America (USA)</div>
+          <p class="desc">
+            We are looking for a Master's degree and 6 months of experience.
+            Employer will accept a Bachelor's degree or foreign equivalency in
+            Computer Science or Electronics Engineering and 5 years of
+            progressive experience.
+          </p>
+        </div>
+
+        <div class="card-footer">
+          <button class="btn edit">Edit Job</button>
+          <button class="btn delete">Delete</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h4>Software Developer/Analyst <span class="job-id">(123457)</span></h4>
+          <div class="location">United States of America (USA)</div>
+          <p class="desc">Bachelor’s degree accepted with relevant experience.</p>
+        </div>
+        <div class="card-footer">
+          <button class="btn view">View More</button>
+          <button class="btn delete">Delete</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div>
+          <h4>Software Developer/Analyst <span class="job-id">(123458)</span></h4>
+          <div class="location">United States of America (USA)</div>
+          <p class="desc">Looking for candidates with strong backend knowledge.</p>
+        </div>
+        <div class="card-footer">
+          <button class="btn view">View More</button>
+          <button class="btn delete">Delete</button>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+</body>
+</html>
